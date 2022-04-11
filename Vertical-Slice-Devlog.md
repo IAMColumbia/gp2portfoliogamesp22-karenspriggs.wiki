@@ -1,4 +1,14 @@
-**#Dependency Handling:#**
-**#Design Patterns:#**
-**#Game Structure:#**
-**#Further Development:#**
+**Dependency Handling:**
+
+
+**Design Patterns:**
+
+
+
+**Game Structure:**
+
+
+
+**Further Development:**
+
+
