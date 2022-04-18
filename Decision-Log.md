@@ -1,1 +1,5 @@
-d
+**Limitations:**
+
+**Patterns Changing Structure:**
+
+**Dependencies:**
