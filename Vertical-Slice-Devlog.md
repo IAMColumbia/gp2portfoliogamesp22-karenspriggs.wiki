@@ -11,7 +11,7 @@ I used the flyweight factory pattern and command pattern mainly. I used the fact
 
 
 **Further Development:**
-* Player choice of monster in battle.
+* Player choice of monster in battle with the monsters from the farm carrying over and choice to switch between monsters.
 * Seed planting and proximity based plant growth triggers.
 * Seed store.
 * Menus for tracking stats from feeding monsters berries.
