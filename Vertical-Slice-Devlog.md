@@ -1,4 +1,5 @@
 **Dependency Handling:**
+* Right now a lot of stuff doesn't need Unity so the dependency is actually pretty good yay.
 
 
 **Design Patterns:**
@@ -6,7 +7,7 @@ I used the flyweight factory pattern and command pattern mainly. I used the fact
 
 
 **Game Structure:**
-
+* Game is in the same scene because Jeff told me to but also it makes it easier since then I don't have to have things communicate with each other between scenes.
 
 
 **Further Development:**
@@ -15,3 +16,9 @@ I used the flyweight factory pattern and command pattern mainly. I used the fact
 * Seed store.
 * Menus for tracking stats from feeding monsters berries.
 * Polish battle UX.
+
+**Things I have to figure out mechanics wise:**
+* How the hell is planting even going to work???? Is the player going to select a place to put it? What are the rules surrounding that? Do they select it in the UI or something? 
+* Why did I do this idea? 
+* What is wrong with me?
+
