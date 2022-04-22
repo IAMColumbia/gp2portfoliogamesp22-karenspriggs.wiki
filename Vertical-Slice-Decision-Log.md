@@ -6,3 +6,4 @@
 * The factory pattern has really helped with this one, especially since there are so many things that I can use it for. It lets me basically have a database of all the monsters, plants, and moves that are in the game that can be pulled from the factory.
 
 **Dependencies:**
+* A lot of the dependencies on Unity are related to the UI (and those scripts are my least favorite honestly they feel gross). I'm not sure how to fix that since the way the scripts are written is because they are meant to work with Unity's UI system.
